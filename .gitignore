@@ -1,0 +1,13 @@
+node_modules
+dist
+data
+.env
+.env.*
+!.env.example
+.venv*/
+.claude/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+*.log
+.DS_Store
